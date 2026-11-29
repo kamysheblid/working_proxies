@@ -1,2 +1,1 @@
-vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@alsu.deev-guard.ir:1289?security=&encryption=mlkem768x25519plus.native.0rtt.l4vL8o_tMDEuI19vLDJYXFJOvYodTEgF6uK6gqjsDVw&headerType=none&type=tcp# | 🇩🇪 speed: 1.97 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWUUd4V3BYbmtUYmt3bUZ2@102.133.225.98:443#filembad-21 | 🇿🇦 speed: 0.23 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTOUVpTFIwemRpeVJKWVR6@102.133.225.98:443#filembad-17 | 🇿🇦 speed: 0.25 Mbps
