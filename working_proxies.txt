@@ -1,3 +1,2 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.195:8080#%40V2rayng_Fast | 🇬🇧 speed: 0.48 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.220:8080#%40V2rayng_Fast | 🇬🇧 speed: 0.20 Mbps
-vless://d1ec39e3-ad7b-4b65-9f65-813696f9a04e@alsu.deev-guard.ir:1289?security=&encryption=mlkem768x25519plus.native.0rtt.l4vL8o_tMDEuI19vLDJYXFJOvYodTEgF6uK6gqjsDVw&headerType=none&type=tcp# | 🇩🇪 speed: 7.12 Mbps
+vless://5f06d628-56ac-49d0-ad60-99f185796a19@109.176.202.177:443?security=reality&encryption=none&pbk=4YuPm6_B_Aa9Um70LtKFnVfA_F8uiwwmXChE_pyXjX8&headerType=none&fp=firefox&type=tcp&sni=delivery.mp.microsoft.com&sid=ec77cd113fc57140# | 🇩🇪 speed: 7.94 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTOUVpTFIwemRpeVJKWVR6@102.133.225.98:443#filembad-17 | 🇿🇦 speed: 0.29 Mbps
