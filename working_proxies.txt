@@ -1,2 +1,1 @@
-vless://d5d738da-85e7-5ed0-fad0-491488c77ccf@46.62.152.237:8009?security=tls&encryption=none&insecure=0&headerType=none&fp=edge&type=tcp&allowInsecure=0&sni=hy.cksurge.ir# | 🇫🇮 speed: 12.39 Mbps
-vless://5f06d628-56ac-49d0-ad60-99f185796a19@109.176.202.177:443?security=reality&encryption=none&pbk=4YuPm6_B_Aa9Um70LtKFnVfA_F8uiwwmXChE_pyXjX8&headerType=none&fp=firefox&type=tcp&sni=delivery.mp.microsoft.com&sid=ec77cd113fc57140# | 🇩🇪 speed: 8.73 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMQ3Zwcy0xOTktMTY4LTEzNi0xOTMtYmFrODQ0Mw@49.51.39.148:443#filembad-20 | 🇺🇸 speed: 6.04 Mbps
