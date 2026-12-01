@@ -1,4 +1,2 @@
-vless://4d685e62-04bf-4a85-a38e-f0983fd0de25@shopp.dravino.ir:35128?security=none&type=tcp&headerType=none&encryption=none# | speed: 16.32 Mbps
-vmess://eyJhZGQiOiIxNzAuMjM5Ljg2LjE3NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI1MzAwNWFjOC1lZWQxLTRlMzItODE4My03MTUyZTA5OTg3N2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvYXJraT9lZD0yMDQ4IiwicG9ydCI6IjQwNzA4IiwicHMiOiJmaWxlbWJhZC00MzYiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIifQ== | speed: 3.89 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpkZjd1bnM0ZHZ1aWlzY2M2@shine.beautifaster.ir:10026#filembad-26 | speed: 7.28 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDWWpfVHVKU0FmZFpZNldKaGxoTV9xMm9RUXE5d2pJUg@t.shadowcrow.ir:1080#filembad-19 | speed: 2.66 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ@130.49.189.158:43558#%40V2rayng_Fast%20 | 🇷🇺 speed: 5.09 Mbps
+vless://4d685e62-04bf-4a85-a38e-f0983fd0de25@shopp.dravino.ir:35128?security=none&type=tcp&headerType=none&encryption=none# | speed: 14.72 Mbps
