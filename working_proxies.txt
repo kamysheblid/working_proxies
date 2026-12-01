@@ -1,2 +1,2 @@
-vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8450?encryption=none&security=tls&sni=arma2ra.ru&fp=firefox&type=grpc&mode=gun&authority=&serviceName=Arma2ra# | 🇩🇪 speed: 12.13 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDWWpfVHVKU0FmZFpZNldKaGxoTV9xMm9RUXE5d2pJUg@t.shadowcrow.ir:1080#filembad-19 | speed: 2.66 Mbps
+vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8450?encryption=none&security=tls&sni=arma2ra.ru&fp=firefox&type=grpc&mode=gun&authority=&serviceName=Arma2ra# | 🇩🇪 speed: 12.18 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDWWpfVHVKU0FmZFpZNldKaGxoTV9xMm9RUXE5d2pJUg@t.shadowcrow.ir:1080#filembad-19 | speed: 6.98 Mbps
