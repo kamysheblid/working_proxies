@@ -1,4 +1,2 @@
-vless://SoonTeam@v2ray.x0netbot.net:20302?security=&encryption=none&headerType=&type=tcp# | speed: 13.93 Mbps
-vless://SoonTeam@v2ray.x0netbot.net:20302?security=none&encryption=none&headerType=none&type=tcp# | 🇫🇷 speed: 4.65 Mbps
-vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@v2ray.x0netbot.net:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&headerType=none&type=tcp&sni=weather.com&sid=79440bc100# | 🇫🇷 speed: 11.63 Mbps
-vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@v2ray.x0netbot.net:20302?encryption=none&security=none&type=tcp# | 🇫🇷 speed: 15.64 Mbps
+vless://4d685e62-04bf-4a85-a38e-f0983fd0de25@shopp.dravino.ir:35128?security=none&type=tcp&headerType=none&encryption=none# | speed: 13.91 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDWWpfVHVKU0FmZFpZNldKaGxoTV9xMm9RUXE5d2pJUg@t.shadowcrow.ir:1080#filembad-19 | speed: 12.23 Mbps
