@@ -1,2 +1,2 @@
-vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8450?encryption=none&security=tls&sni=arma2ra.ru&fp=firefox&type=grpc&mode=gun&authority=&serviceName=Arma2ra# | 🇩🇪 speed: 9.08 Mbps
-vless://f71db281-a189-47f0-b6db-9909083d399d@zibanabz.jonsonvip.ir:8080?encryption=mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ&security=none&type=tcp&headerType=none# | 🇫🇮 speed: 15.09 Mbps
+vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@46.247.109.135:443?security=reality&encryption=none&pbk=K41mxSIT1WcM8QEiZQxs7n_qOroaPucFMHamzWICKVQ&host=%2F%3FTelegram---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24---%40iranping24%2F&headerType=none&fp=firefox&type=tcp&sni=graff.cosmograff.com# | 🇩🇪 speed: 8.41 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA==@tr.subscriptionservice.ir:2089#filembad-24 | 🇹🇷 speed: 21.77 Mbps
