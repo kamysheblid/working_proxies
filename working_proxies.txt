@@ -1,2 +1,2 @@
-vless://SoonTeam@v2ray.x0netbot.net:20302?security=&encryption=none&headerType=&type=tcp# | speed: 4.52 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBNjAzNEM0MTA2QzE0QTU0RUJCNzlBM0Y5Qjg0MzI5Nw@198.46.171.187:23331#filembad-13 | 🇺🇸 speed: 2.24 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ@130.49.189.158:43558#%40V2rayng_Fast%20 | 🇷🇺 speed: 3.92 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBNjAzNEM0MTA2QzE0QTU0RUJCNzlBM0Y5Qjg0MzI5Nw@198.46.171.187:23331#filembad-13 | 🇺🇸 speed: 5.88 Mbps
