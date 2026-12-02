@@ -1,5 +1,4 @@
-vless://SoonTeam@v2ray.x0netbot.net:20302?security=&encryption=none&headerType=&type=tcp# | 🇫🇷 speed: 5.27 Mbps
-vless://SoonTeam@v2ray.x0netbot.net:20302?security=none&encryption=none&headerType=none&type=tcp# | speed: 6.20 Mbps
-vless://ae1c12b0-df98-5f76-9adc-bd3380a3dbbd@v2ray.x0netbot.net:443?security=reality&encryption=none&pbk=k-TXIgjMubky6NjzIcfENwHNPaR_FlTsufR4Lz1zSAA&headerType=none&type=tcp&sni=weather.com&sid=79440bc100# | speed: 5.75 Mbps
-vless://e56753f9-8652-491e-9f25-a4108266ad46@87.107.114.56:4652?authority=&encryption=none&fp=chrome&pbk=x4AYTvrLDgHPGMgeFZ540HC4M1ac8dWkxYyqiC2Mtgs&security=reality&serviceName=&sid=77ba93&sni=us.vrzn.download.nvidia.com&spx=%2Fb9ef05a19d6c631&support-x25519mlkem768=true&type=grpc# | 🇮🇷 speed: 11.74 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBNjAzNEM0MTA2QzE0QTU0RUJCNzlBM0Y5Qjg0MzI5Nw@198.46.171.187:23331#filembad-13 | 🇺🇸 speed: 2.93 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp5WmlQcnI0ODRPZFNZY2l2RFV2K1VJeWd3dnlXK0hRWXl0S3NJZ1R3OXRVPQ@130.49.189.158:43558#%40V2rayng_Fast%20 | 🇷🇺 speed: 4.52 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#%40V2rayng_Fast%20 | 🇬🇧 speed: 0.34 Mbps
+vless://e56753f9-8652-491e-9f25-a4108266ad46@87.107.114.56:4652?authority=&encryption=none&fp=chrome&pbk=x4AYTvrLDgHPGMgeFZ540HC4M1ac8dWkxYyqiC2Mtgs&security=reality&serviceName=&sid=77ba93&sni=us.vrzn.download.nvidia.com&spx=%2Fb9ef05a19d6c631&support-x25519mlkem768=true&type=grpc# | 🇮🇷 speed: 10.87 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBNjAzNEM0MTA2QzE0QTU0RUJCNzlBM0Y5Qjg0MzI5Nw@198.46.171.187:23331#filembad-13 | 🇺🇸 speed: 2.72 Mbps
