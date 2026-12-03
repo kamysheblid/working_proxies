@@ -1,2 +1,2 @@
-vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&sni=57.129.131.200&type=tcp# | 🇬🇧 speed: 13.69 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA@tr.subscriptionservice.ir:2089#filembad-17 | 🇹🇷 speed: 23.84 Mbps
+vless://d0e89e5c-20fd-4864-3cbd-cd3788838b0b@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws# | speed: 22.82 Mbps
+vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&sni=57.129.131.200&type=tcp# | 🇬🇧 speed: 8.48 Mbps
