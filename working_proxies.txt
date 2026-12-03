@@ -1,3 +1,1 @@
-vless://47f16dd3-57fd-4c1a-8205-0522a1d0250f@panel.jorvexo.ir:1152?mode=auto&path=%2F&security=reality&encryption=none&extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22scMinPostsIntervalMs%22%3A%2230%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&pbk=Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE&fp=chrome&spx=%2F&type=xhttp&sni=in.tradingview.com&sid=ead6bdba606219a2# | speed: 14.47 Mbps
-vless://67ccfdee-bdc2-43a0-bdf4-c22008a1f9d8@ci.cloudof1.ir:2053?security=none&encryption=none&headerType=none&type=tcp# | speed: 16.45 Mbps
-vless://5f06d628-56ac-49d0-ad60-99f185796a19@109.176.202.177:443?encryption=none&fp=&pbk=4YuPm6_B_Aa9Um70LtKFnVfA_F8uiwwmXChE_pyXjX8&security=reality&sid=ec77cd113fc57140&sni=delivery.mp.microsoft.com&type=tcp# | 🇩🇪 speed: 7.58 Mbps
+vless://67ccfdee-bdc2-43a0-bdf4-c22008a1f9d8@ci.cloudof1.ir:2053?security=none&encryption=none&headerType=none&type=tcp# | speed: 14.67 Mbps
