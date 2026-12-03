@@ -1,3 +1,2 @@
-vless://d3cab822-f1d2-4e9e-5c3d-9859d756de06@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws# | speed: 24.77 Mbps
-vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&sni=57.129.131.200&type=tcp# | 🇬🇧 speed: 11.18 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMTmM5aC80TkE5UTZaSE5lWUhvVDVYL2ZSOWFvRTlLUVIxU1doVkRIQm9nPQ==@130.49.189.158:43558#%F0%9F%87%B7%F0%9F%87%BARU-130.49.189.158-0261 | 🇷🇺 speed: 4.52 Mbps
+vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&sni=57.129.131.200&type=tcp# | 🇬🇧 speed: 12.90 Mbps
+vless://f71db281-a189-47f0-b6db-9909083d399d@zibanabz.jonsonvip.ir:8080?encryption=mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ&security=none&type=tcp&headerType=none# | 🇩🇪 speed: 5.31 Mbps
