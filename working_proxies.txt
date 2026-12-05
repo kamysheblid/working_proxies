@@ -1,3 +1,1 @@
-vless://ef05d108-108d-42af-a6e4-95fa1f24fbf1@195.110.15.237:22421?security=reality&encryption=none&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&headerType=none&fp=chrome&type=tcp&sni=yahoo.com&sid=2efbb0033df59520# | 🇩🇪 speed: 6.74 Mbps
-vless://ef05d108-108d-42af-a6e4-95fa1f24fbf1@85.155.226.40:20753?security=reality&encryption=none&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&headerType=none&fp=chrome&type=tcp&sni=yahoo.com&sid=2efbb0033df59520# | 🇳🇱 speed: 1.58 Mbps
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=none&encryption=none&headerType=none&type=tcp# | 🇬🇧 speed: 15.00 Mbps
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=none&encryption=none&headerType=none&type=tcp# | 🇬🇧 speed: 12.53 Mbps
