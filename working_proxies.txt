@@ -1,2 +1,1 @@
-vless://1a6063be-dacc-484b-aa0f-42e91e3df5bd@89.105.208.118:2083?path=%2Fvless-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=onecloudstream.com# | 🇳🇱 speed: 11.83 Mbps
-vless://94aa7c65-c1f6-4b08-9ffd-3839ab398d9e@vip.black-tuunel.shop:8443?encryption=mlkem768x25519plus.native.0rtt.LhhKv01IvgsFlta3yDriTMmPcJRiUht3eqMLplHDY1o&security=reality&sni=addons.mozilla.org&fp=firefox&pbk=mdEF9IP_UQ5qCsuQsjNcbd9CdrpcGNgrZjnZu0vQYzc&sid=83d5536b02b36787&type=tcp&headerType=none#filembad-247 | speed: 12.14 Mbps
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=none&type=tcp# | 🇬🇧 speed: 15.38 Mbps
