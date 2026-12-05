@@ -1,1 +1,2 @@
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=none&type=tcp# | 🇬🇧 speed: 5.89 Mbps
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=none&type=tcp# | 🇬🇧 speed: 5.17 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpMTmM5aC80TkE5UTZaSE5lWUhvVDVYL2ZSOWFvRTlLUVIxU1doVkRIQm9nPQ==@130.49.189.158:43558#%F0%9F%87%B7%F0%9F%87%BARU-130.49.189.158-0299 | 🇷🇺 speed: 4.03 Mbps
