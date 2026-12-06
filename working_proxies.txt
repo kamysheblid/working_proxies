@@ -1,1 +1,1 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080?type=tcp&headerType=none#t.me%2FW570W%F0%9F%9A%80%E3%80%BD%EF%B8%8F | 🇬🇧 speed: 0.32 Mbps
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=none&encryption=none&headerType=none&type=tcp# | 🇬🇧 speed: 6.03 Mbps
