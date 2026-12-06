@@ -1,2 +1,0 @@
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=none&encryption=none&headerType=none&type=tcp#filembad-247 | 🇬🇧 speed: 14.39 Mbps
-vless://3b91c6b2-d867-43ff-be4b-5d0fea797110@gery.dimoby.ir:80?path=%2FWEbSOCKLET&security=none&encryption=none&type=ws#filembad-115 | speed: 3.30 Mbps
