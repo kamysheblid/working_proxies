@@ -1,0 +1,1 @@
+vless://81016983-d9cd-41b7-a7df-fb7718f661b7@gostar23.kooshaha.com:443?encryption=none&security=tls&type=ws&headerType=none&path=%2Fvr1023%3Fed%3D2560&sni=gostar23.kooshaha.com&fp=firefox# | 🇮🇷 speed: 20.17 Mbps
