@@ -1,4 +1,3 @@
-vless://5ca54660-3238-4e5a-a613-37acc3863014@176.117.107.203:443?encryption=none&fp=chrome&pbk=kW6_2Df0hXWEu6ke6GMPLJGb0wBnheWjeClsS6kQTkA&security=reality&sid=8c&sni=www.goo.gl&spx=%2Fad5c7886cf0c027&support-x25519mlkem768=true&type=tcp# | 🇮🇷 speed: 8.57 Mbps
-vless://5ca54660-3238-4e5a-a613-37acc3863014@176.117.107.203:443?security=reality&encryption=none&pbk=kW6_2Df0hXWEu6ke6GMPLJGb0wBnheWjeClsS6kQTkA&headerType=none&fp=chrome&spx=%2Fad5c7886cf0c027&type=tcp&sni=www.goo.gl&sid=417ffc# | 🇮🇷 speed: 7.96 Mbps
-vless://b8855c69-2d8f-4e44-97a1-064ce80192d3@beta.altheora.ir:7554?security=reality&encryption=mlkem768x25519plus.native.0rtt.iHAOnXZRbcPdzNLzz5agg1EBPxvvyFzGOTa1k8HuMT4&pbk=wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=913ba29b511713ad# | 🇮🇷 speed: 15.88 Mbps
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=&type=tcp# | 🇬🇧 speed: 7.44 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.194:8080#%20%40HajmVPN_Config%20-%20%F0%9F%87%A9%F0%9F%87%AA%20 | 🇬🇧 speed: 0.37 Mbps
+vless://43875cea-4940-4e9c-8362-b3858171968f@31.76.30.224:8010?encryption=none&fp=firefox&host=fi1.detectivegame.world&mode=auto&path=%2Fxh&security=tls&sni=fi1.detectivegame.world&type=xhttp# | 🇫🇮 speed: 0.33 Mbps
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=&type=tcp# | 🇬🇧 speed: 15.05 Mbps
