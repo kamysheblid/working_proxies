@@ -1,4 +1,1 @@
-vless://5ca54660-3238-4e5a-a613-37acc3863014@176.117.107.203:443?security=reality&encryption=none&pbk=kW6_2Df0hXWEu6ke6GMPLJGb0wBnheWjeClsS6kQTkA&headerType=none&fp=chrome&spx=%2Fad5c7886cf0c027&type=tcp&sni=g.co&sid=417ffc# | 🇮🇷 speed: 8.63 Mbps
-vless://5ca54660-3238-4e5a-a613-37acc3863014@176.117.107.203:443?encryption=none&fp=chrome&pbk=kW6_2Df0hXWEu6ke6GMPLJGb0wBnheWjeClsS6kQTkA&security=reality&sid=8c&sni=www.goo.gl&spx=%2Fad5c7886cf0c027&support-x25519mlkem768=true&type=tcp# | 🇮🇷 speed: 8.40 Mbps
-vless://5ca54660-3238-4e5a-a613-37acc3863014@176.117.107.203:443?security=reality&encryption=none&pbk=kW6_2Df0hXWEu6ke6GMPLJGb0wBnheWjeClsS6kQTkA&headerType=none&fp=chrome&spx=%2Fad5c7886cf0c027&type=tcp&sni=www.goo.gl&sid=417ffc# | 🇮🇷 speed: 7.95 Mbps
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=&type=tcp# | 🇬🇧 speed: 13.92 Mbps
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=&type=tcp# | 🇬🇧 speed: 13.62 Mbps
