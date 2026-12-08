@@ -1,1 +1,1 @@
-vless://18f334e5-337c-4073-b704-1b9fd6da8486@111.235.151.210:8103?encryption=mlkem768x25519plus.native.0rtt.uVD9IGcyi2HI5QQNvYtwBPlArHE9AbELA3Qfjw1783Q&security=none&type=tcp&headerType=none# | 🇩🇪 speed: 8.20 Mbps
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=&encryption=none&headerType=&type=tcp# | 🇬🇧 speed: 8.93 Mbps
