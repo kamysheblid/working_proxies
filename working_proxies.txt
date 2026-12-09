@@ -1,0 +1,5 @@
+vless://a8743ff7-925b-4a25-880d-0efcd0bfb6c7@167.233.183.188:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=static.108.112.28.2.clients.your-server.de# | 🇩🇪 speed: 13.52 Mbps
+vless://bf4a73fb-a07f-4e76-9d60-254347aebea1@48.102.143.105:8443?mode=gun&security=reality&encryption=none&pbk=ToEUItAN5Af4NmizWY-S0D94mBxAf60mCxOa2Ogm33I&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#filembad-440 | 🇺🇸 speed: 6.86 Mbps
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp#canfingV2rayNG-353 | 🇬🇧 speed: 8.99 Mbps
+vless://2875ddb3-b614-419e-97a4-1fe8f8b08e05@nc3tv5.gomqiro.ir:4002?security=reality&encryption=none&pbk=gNJZix6GHGuB246_yD6n0EQQY-6Vb1zXg3ipjnubawE&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=6d66b2bd572f34fb#filembad-153 | speed: 8.25 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6YWozUmswOGxtOU9PWmJSU254LWN1QXQ2YXN6S19JbA@fnq1.sublinkplas.ir:53731#filembad-20 | speed: 10.38 Mbps
