@@ -1,9 +1,7 @@
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp# | 🇬🇧 speed: 13.73 Mbps
-vless://d997be9f-1e3b-4707-a380-7646d413330e@tr.subscriptionservice.ir:8443?encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&security=none&type=tcp&headerType=http&host=play.googleapis.com&path=%2F#filembad-474 | 🇹🇷 speed: 27.77 Mbps
-vless://bf4a73fb-a07f-4e76-9d60-254347aebea1@48.102.143.105:8443?mode=gun&security=reality&encryption=none&pbk=ToEUItAN5Af4NmizWY-S0D94mBxAf60mCxOa2Ogm33I&fp=firefox&type=grpc&serviceName=api&sni=chatgpt.com#filembad-440 | 🇺🇸 speed: 12.68 Mbps
-vless://bb48557d-6406-4b2a-b371-86876221eee6@194.238.79.149:443?encryption=none&security=none&type=tcp#filembad-434 | 🇩🇪 speed: 15.79 Mbps
-vless://9e92bb57-2332-4c30-bb97-f269a94e53a3@204.138.145.163:443?security=reality&encryption=none&pbk=SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=296654cee8d6832e#filembad-359 | 🇺🇸 speed: 5.88 Mbps
-vless://45e66283-51ea-4184-8104-bef27b73b989@a67a39g.us12.safetunn.shop:443?pbk=S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs&security=reality&serviceName=27275890f08a&sid=28b99a1914c6d218&type=grpc#filembad-210 | 🇺🇸 speed: 7.46 Mbps
-vless://2875ddb3-b614-419e-97a4-1fe8f8b08e05@nc3tv5.gomqiro.ir:4002?security=reality&encryption=none&pbk=gNJZix6GHGuB246_yD6n0EQQY-6Vb1zXg3ipjnubawE&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=6d66b2bd572f34fb#filembad-153 | 🇩🇪 speed: 14.67 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6YWozUmswOGxtOU9PWmJSU254LWN1QXQ2YXN6S19JbA@fnq1.sublinkplas.ir:53731#filembad-20 | speed: 12.84 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4TXJxNldVYnFGVzBjWXB4clg0dlNYSFNtVjZQdXJSVg@mojigr.fusetea.ir:1202?#filembad-19 | speed: 5.47 Mbps
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp# | 🇬🇧 speed: 14.79 Mbps
+vless://bd341433-ca5e-4002-9c3e-cdde79ae5361@webdade.dearhossein-taktaz.ir:2087?encryption=none&security=tls&sni=webdade.dearhossein-taktaz.ir&fp=chrome&alpn=h2%2Chttp%2F1.1&type=tcp&headerType=none#filembad-437 | 🇳🇱 speed: 6.87 Mbps
+vless://bb48557d-6406-4b2a-b371-86876221eee6@194.238.79.149:443?encryption=none&security=none&type=tcp#filembad-434 | 🇩🇪 speed: 8.51 Mbps
+vless://9e92bb57-2332-4c30-bb97-f269a94e53a3@204.138.145.163:443?security=reality&encryption=none&pbk=SkR5Vn9gdkPsr7MInaC9rkAaJz57VeGN4U2AgXaol0s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.microsoft.com&sid=296654cee8d6832e#filembad-359 | speed: 7.47 Mbps
+vless://2875ddb3-b614-419e-97a4-1fe8f8b08e05@nc3tv5.gomqiro.ir:4002?security=reality&encryption=none&pbk=gNJZix6GHGuB246_yD6n0EQQY-6Vb1zXg3ipjnubawE&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=6d66b2bd572f34fb#filembad-153 | speed: 14.47 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp6YWozUmswOGxtOU9PWmJSU254LWN1QXQ2YXN6S19JbA@fnq1.sublinkplas.ir:53731#filembad-20 | 🇫🇮 speed: 8.18 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp4TXJxNldVYnFGVzBjWXB4clg0dlNYSFNtVjZQdXJSVg@mojigr.fusetea.ir:1202?#filembad-19 | speed: 6.66 Mbps
