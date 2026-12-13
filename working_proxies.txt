@@ -1,3 +1,1 @@
-vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp#canfingV2rayNG-322 | 🇬🇧 speed: 14.96 Mbps
-vless://4cee6452-fc52-4fbb-b45a-b44831dbba3a@91.107.181.45:47936?security=none&encryption=mlkem768x25519plus.native.0rtt.MVGeBQnnWrFUL83Oc5z551B4O1qMRrA0VO09WrnegD0&headerType=none&type=tcp#filembad-212 | 🇩🇪 speed: 4.91 Mbps
-vless://9045d71f-4157-4cbd-a129-f7992926f4b6@xinxuanx.duckdns.org:58?security=none&type=raw#%F0%9F%87%BA%F0%9F%87%B8%20%40goololgoo%20%F0%9F%94%90%20%D9%88%DB%8C%E2%80%8C%D9%BE%DB%8C%E2%80%8C%D8%A7%D9%86%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%7C%20Free%20Proxy%F0%9F%92%A5 | speed: 2.38 Mbps
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?encryption=none&security=none&type=tcp#canfingV2rayNG-322 | 🇬🇧 speed: 15.23 Mbps
