@@ -1,2 +1,1 @@
-vless://df194ac5-ecd9-4847-a6bf-6bf29a5fcf1f@zibanabz.jonsonvip.ir:8080?encryption=mlkem768x25519plus.native.0rtt._fFH4skXICMnTh4JT8Z-opz_fEPLVLD1w2NW3PN7tgQ&security=none&type=tcp&headerType=none#filembad-440 | 🇮🇪 speed: 18.12 Mbps
-vless://4cee6452-fc52-4fbb-b45a-b44831dbba3a@91.107.181.45:47936?security=none&encryption=mlkem768x25519plus.native.0rtt.MVGeBQnnWrFUL83Oc5z551B4O1qMRrA0VO09WrnegD0&headerType=none&type=tcp#filembad-212 | 🇩🇪 speed: 2.97 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowU3hMWEZ0b21ZOXlwTzRvOHJyTldFcE5TWkVGenNNbmZoQkVUVWQzb093PQ@130.49.189.158:43558#filembad-17 | 🇷🇺 speed: 5.69 Mbps
