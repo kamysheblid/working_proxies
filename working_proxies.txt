@@ -1,0 +1,2 @@
+vless://49f08877-d59a-42d3-9833-7c0a84bbc938@185.198.247.159:8443?mode=stream-one&path=%2Fwatch%2Flive%2F&security=tls&encryption=none&insecure=0&host=nl4-edge102.zelviroi.org&type=xhttp&allowInsecure=0&sni=nl4-edge102.zelviroi.org# | 🇮🇹 speed: 4.21 Mbps
+vless://c57dfe75-f85d-45db-a59a-56ec1563ea84@65.109.182.74:8585?security=none&encryption=none&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=none&type=tcp#%F0%9F%87%AB%F0%9F%87%AE%40 | 🇫🇮 speed: 3.87 Mbps
