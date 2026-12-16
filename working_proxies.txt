@@ -1,4 +1,0 @@
-vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@london1.herfeishoo20.com:443?path=%2F&security=&encryption=none&host=varzesh3.com&type=ws# | 🇩🇪 speed: 7.17 Mbps
-vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@91.107.246.183:443?path=%2F&security=none&encryption=none&type=ws# | 🇩🇪 speed: 6.15 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpnQjEyY0plT0gwbHhCS3JfdmZBeU92Zk5Eb0ZuTG9hZw@fnq1.sublinkplas.ir:53731#filembad-18 | speed: 9.34 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#%40internet_azad_2026%2815%20December%29 | 🇬🇧 speed: 0.33 Mbps
