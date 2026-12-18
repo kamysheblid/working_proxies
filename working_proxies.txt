@@ -1,7 +1,7 @@
-vless://d7f3bfcf-5b07-4c64-a2e8-99db02089006@DEP.zqpm.ir:22421?security=reality&encryption=none&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&headerType=none&fp=chrome&type=tcp&sni=yahoo.com&sid=2efbb0033df59520#filembad-418 | 🇩🇪 speed: 3.85 Mbps
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.54:19999#filembad-126 | 🇳🇱 speed: 12.11 Mbps
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.18:19999#filembad-125 | 🇳🇱 speed: 13.23 Mbps
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.135:19999#filembad-123 | 🇳🇱 speed: 15.39 Mbps
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.176.197:19999#filembad-105 | 🇺🇸 speed: 8.42 Mbps
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.216.246.9:19999#filembad-72 | 🇩🇪 speed: 14.46 Mbps
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.222.203.18:19999#filembad-69 | 🇵🇹 speed: 11.15 Mbps
+vless://c32d270a-08c0-455d-b305-16162fd1fa36@ir2.durwinvip61.ir:45050?security=none&encryption=none&headerType=none&type=tcp#%40Vpn_pro_net%7C%20%F0%9D%90%8D%F0%9D%90%8B%F0%9F%87%B3%F0%9F%87%B1 | 🇮🇷 speed: 12.20 Mbps
+vless://d7f3bfcf-5b07-4c64-a2e8-99db02089006@DEP.zqpm.ir:22421?security=reality&encryption=none&pbk=PF8LdirtBEOQ_w9-1-i3mhgeFYbIQ1iOu1FPCfxUHQo&headerType=none&fp=chrome&type=tcp&sni=yahoo.com&sid=2efbb0033df59520#filembad-418 | 🇩🇪 speed: 3.71 Mbps
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.54:19999#filembad-126 | 🇳🇱 speed: 15.18 Mbps
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.18:19999#filembad-125 | 🇳🇱 speed: 16.21 Mbps
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@95.155.131.135:19999#filembad-123 | 🇳🇱 speed: 16.36 Mbps
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@216.106.176.197:19999#filembad-105 | 🇺🇸 speed: 8.56 Mbps
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.222.203.18:19999#filembad-69 | 🇵🇹 speed: 11.37 Mbps
