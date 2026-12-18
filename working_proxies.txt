@@ -1,2 +1,5 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.40.166.18:19999#filembad-105 | 🇦🇷 speed: 4.59 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZWTh4aDd5Um1IUW13cVdm@102.133.229.172:443#filembad-21 | 🇿🇦 speed: 0.23 Mbps
+vless://fa95793c-2bf4-4286-953c-ada3f7623edb@p11real3.greewebservices.ir:1040?encryption=none&security=reality&sni=play.googleapis.com&fp=chrome&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&sid=9b60d3&type=tcp&headerType=none#filembad-455 | 🇧🇬 speed: 8.19 Mbps
+vless://c31cbb83-4d28-4725-bcc6-b65812bdf3f2@mych.lostgaming.ir:2626?mode=auto&path=%2FDeliveryxut%2F%2F%3FTELEGRAM-TEHRANARGO%2F&security=reality&encryption=mlkem768x25519plus.native.0rtt.lXgnMVFwg4gX2HKZIPtjlSNS_QzQjs_uklSPbTzImgo&pbk=3ie1FxvUVye5Vxv5dPjiGSbkVELMvUVJ_NrPdSB2SAU&host=channel.varna-rp.ir&fp=chrome&type=xhttp&sni=Aparat.com&sid=d730b1113d638b44#filembad-410 | 🇮🇷 speed: 7.21 Mbps
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@www.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=42#filembad-144 | speed: 9.00 Mbps
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.222.112.206:19999#filembad-104 | 🇳🇱 speed: 14.98 Mbps
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.114.120.7:19999#filembad-83 | 🇬🇧 speed: 9.53 Mbps
