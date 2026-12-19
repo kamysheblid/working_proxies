@@ -1,6 +1,6 @@
-vless://13547a7b-9bb1-4a0a-ac3e-5b47b4c796c5@212.135.103.185:2083?security=none&serviceName=service-09d9878f9495&type=grpc# | 🇬🇧 speed: 6.79 Mbps
-vless://0dfbc01e-db05-4db8-b7ec-dbfa82ec5c78@v2kingshop.cfd:443?encryption=none&security=tls&type=xhttp&headerType=none&path=%2Fstream&host=v2kingshop.cfd&mode=auto&sni=v2kingshop.cfd&alpn=h2# | 🇮🇷 speed: 4.24 Mbps
-vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@91.107.246.183:443?path=%2F&security=none&encryption=none&type=ws# | 🇩🇪 speed: 2.62 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.218-5769 | 🇬🇧 speed: 0.29 Mbps
-vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@91.107.246.183:443?path=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&security=none&encryption=none&type=ws#filembad-130 | 🇩🇪 speed: 13.38 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQTDRhaFNvTE5xcko4bVFaMXVLRkxHOG84VzRUY1lEVUlXMGdsZHA5R3JzPQ@130.49.189.158:43558#filembad-46 | 🇷🇺 speed: 5.58 Mbps
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=261c#Tel%40V2rayng_Fast%20%F0%9F%87%A8%F0%9F%87%A6 | 🇩🇪 speed: 6.77 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpRQ1hEeHVEbFRUTUQ3anRnSFVqSW9q@193.29.139.168:8080#%40V2rayng_Fast%20%F0%9F%87%A7%F0%9F%87%AA%20%D9%87%D9%85%D8%B1%D8%A7%D9%86%D8%B3%D9%84 | 🇳🇱 speed: 0.39 Mbps
+vless://0dfbc01e-db05-4db8-b7ec-dbfa82ec5c78@v2kingshop.cfd:443?encryption=none&security=tls&type=xhttp&headerType=none&path=%2Fstream&host=v2kingshop.cfd&mode=auto&sni=v2kingshop.cfd&alpn=h2# | 🇮🇷 speed: 19.66 Mbps
+vless://13547a7b-9bb1-4a0a-ac3e-5b47b4c796c5@212.135.103.185:2083?security=none&serviceName=service-09d9878f9495&type=grpc# | 🇬🇧 speed: 6.70 Mbps
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.9:19999#%F0%9F%87%A6%F0%9F%87%B7AR-89.40.166.9-0260 | 🇦🇷 speed: 4.49 Mbps
+vless://bf203afb-3081-4b37-891f-96482184259d@login.arakphone.ir:37488?security=reality&encryption=mlkem768x25519plus.native.0rtt.tCjpJV9Ca3VHIB06BKo-BjIglMubL1fAjFng2TEPNDY&pbk=xYXiowxhfgwNogSMqKj_TsGB8xJ7mMcXqJPkWnxhj2o&headerType=none&fp=chrome&type=tcp&sni=farsroid.ir&sid=a66144f6e5932875#filembad-403 | speed: 7.69 Mbps
