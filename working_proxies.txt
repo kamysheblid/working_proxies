@@ -1,4 +1,0 @@
-vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@ww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=261c#Tel%40V2rayng_Fast%20%F0%9F%87%A8%F0%9F%87%A6 | 🇩🇪 speed: 13.70 Mbps
-vless://00feda63-87ca-445f-8bcf-504e1bc35629@46.8.69.202:443?security=reality&encryption=none&pbk=OJr3EQNsB0hf6cU3ePC8viVMDEv9JQx_7edt_qt28ws&headerType=&fp=chrome&spx=%2F&type=tcp&sni=www.cloudflare.com&sid=8aef71c0# | 🇳🇱 speed: 11.98 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.192:8080#%40FarazV2ray | 🇬🇧 speed: 0.18 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQTDRhaFNvTE5xcko4bVFaMXVLRkxHOG84VzRUY1lEVUlXMGdsZHA5R3JzPQ@130.49.189.158:43558#filembad-46 | 🇷🇺 speed: 4.41 Mbps
