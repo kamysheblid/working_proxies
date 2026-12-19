@@ -1,1 +1,1 @@
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@89.40.166.18:19999#filembad-90 | 🇦🇷 speed: 4.66 Mbps
+vless://1bfc0a80-6a7e-4504-afd3-30d04cbfb4dc@ci.cloudof1.ir:2053?security=&encryption=none&headerType=&type=tcp# | speed: 14.44 Mbps
