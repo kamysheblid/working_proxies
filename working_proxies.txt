@@ -1,6 +1,6 @@
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.202:8080#%20%40HajmVPN_Config%20-%20%F0%9F%87%A9%F0%9F%87%AA%20 | 🇬🇧 speed: 0.21 Mbps
-vless://c4bf47cc-993c-43ae-b2fd-77d18a4d0193@beta.altheora.ir:52366?security=reality&encryption=mlkem768x25519plus.native.0rtt.z62VKWzJi7LYdUUQj5628Mmw0v84UdILbU16zhxQkEo&pbk=wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=c28e2cf08428af00# | 🇮🇷 speed: 12.79 Mbps
-vless://ab2872d4-0a1b-4c14-d652-5d7c4143bad6@game.celvixo.ir:2087?path=%2F&security=none&encryption=none&host=cp.xelzano.ir&type=ws# | 🇹🇷 speed: 23.48 Mbps
-vless://13547a7b-9bb1-4a0a-ac3e-5b47b4c796c5@212.135.103.185:2083?security=none&serviceName=service-09d9878f9495&type=grpc# | 🇬🇧 speed: 6.74 Mbps
-vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@wwww.fervian.ir:443?security=reality&encryption=none&pbk=I_pV36Nsi7y4EFSDPk6rcKG-VyJzFuf-bJtXEL_sFnM&headerType=none&fp=chrome&type=tcp&sni=tgju.org&sid=625ca087# | 🇩🇪 speed: 5.07 Mbps
-vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=uk.safebridge.ir&fp=random&type=ws&allowInsecure=0&sni=uk.safebridge.ir#%40internet_azad_2026%2818%20December%29 | speed: 4.68 Mbps
+vless://13547a7b-9bb1-4a0a-ac3e-5b47b4c796c5@212.135.103.185:2083?security=none&serviceName=service-09d9878f9495&type=grpc# | 🇬🇧 speed: 6.79 Mbps
+vless://0dfbc01e-db05-4db8-b7ec-dbfa82ec5c78@v2kingshop.cfd:443?encryption=none&security=tls&type=xhttp&headerType=none&path=%2Fstream&host=v2kingshop.cfd&mode=auto&sni=v2kingshop.cfd&alpn=h2# | 🇮🇷 speed: 4.24 Mbps
+vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@91.107.246.183:443?path=%2F&security=none&encryption=none&type=ws# | 🇩🇪 speed: 2.62 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.218-5769 | 🇬🇧 speed: 0.29 Mbps
+vless://05c1e0ae-20b2-497e-b3fb-4ec61d80c005@91.107.246.183:443?path=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&security=none&encryption=none&type=ws#filembad-130 | 🇩🇪 speed: 13.38 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpQTDRhaFNvTE5xcko4bVFaMXVLRkxHOG84VzRUY1lEVUlXMGdsZHA5R3JzPQ@130.49.189.158:43558#filembad-46 | 🇷🇺 speed: 5.58 Mbps
