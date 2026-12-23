@@ -1,3 +1,0 @@
-vmess://eyJhZGQiOiJmcmVlLmVydGViYXRnb29zdGFyLmlyIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6ImNocm9tZSIsImhvc3QiOiIiLCJpZCI6IjY3M2E5NGY3LTUwNGUtNDNjYy04ZTRlLTZjMzgwODZlNjk2ZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJmaWxlbWJhZC01MzIiLCJzY3kiOiJhdXRvIiwic25pIjoiZnJlZS5lcnRlYmF0Z29vc3Rhci5pciIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ== | speed: 20.95 Mbps
-vless://b538377e-c372-414d-bd02-becfed21852f@162.159.249.219:443?path=%2Ftrn7TJz&security=tls&encryption=none&insecure=0&host=shazam.wbciran.com&fp=chrome&type=ws&allowInsecure=0&sni=shazam.wbciran.com#filembad-387 | speed: 0.25 Mbps
-ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ@82.38.31.220:8080#canfingV2rayNG-60 | 🇬🇧 speed: 0.25 Mbps
