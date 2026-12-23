@@ -1,0 +1,2 @@
+vless://e103ec4c-8ce5-4ba4-b511-cd05008b9249@65.109.210.149:8080?security=none&encryption=none&host=newde2.setmedia.ir&headerType=http&type=tcp&path=%2Fdigikala# | 🇫🇮 speed: 14.02 Mbps
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#filembad-39 | 🇬🇧 speed: 0.36 Mbps
