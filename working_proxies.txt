@@ -1,1 +1,0 @@
-vless://691e571c-76b3-47ad-8dc5-12aed4b73b24@pannelspeedme.persiansubpannel.ir:9443?security=reality&encryption=mlkem768x25519plus.native.0rtt.PClXOiaHYFdjygbr2ZTjqTMU7xtsHsmzMPY_1q7ok0k&pbk=E5bgFncYpSIGCWmz3d5Z6xFeRqW7TTqMRrFcF1PkMwU&headerType=none&fp=chrome&spx=%2F374e6703f586c5f&type=tcp&sni=www.amazonaws-china.com&sid=46b1# | 🇩🇪 speed: 15.37 Mbps
