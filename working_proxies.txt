@@ -1,2 +1,1 @@
-vless://e103ec4c-8ce5-4ba4-b511-cd05008b9249@65.109.210.149:8080?security=none&encryption=none&host=newde2.setmedia.ir&headerType=http&type=tcp&path=%2Fdigikala# | 🇫🇮 speed: 14.02 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.204:8080#filembad-39 | 🇬🇧 speed: 0.36 Mbps
+vless://5ccdd217-64b3-4db0-a469-670d591b5318@91.107.158.146:35619?security=reality&encryption=none&pbk=RmJBzxmE3hK4FHfXFVAs78hICID8axKhC8o0nN1nUng&host=%2F%3FTelegram---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP---%40pirozi_ArGaP&headerType=none&fp=chrome&spx=%2F5ad49032d6d765b&type=tcp&sni=play.google.com&sid=1b#%40V2rayng_Fast | 🇩🇪 speed: 2.83 Mbps
