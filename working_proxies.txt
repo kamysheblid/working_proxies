@@ -1,1 +1,0 @@
-vless://36cf9b94-68c7-4971-a993-386f258dd1ea@star-tun0.juxqem.ir:2012?security=reality&encryption=none&pbk=2ZDcHYGfa4K8_EcUWbAJHAPp7KjMUKjAMkCKSuJaxGE&headerType=none&fp=qq&type=tcp&sni=play.google.com&sid=2d530eb0927d527d# | 🇮🇷 speed: 6.33 Mbps
