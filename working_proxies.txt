@@ -1,2 +1,0 @@
-vless://bdfee175-0644-47d0-ac5a-1b10a42629d2@94.184.35.58:8880?alpn=h2&fp=firefox&host=lite-gr2.zivoryx.ir&path=/lite&security=tls&sni=lite-gr2.zivoryx.ir&type=ws#%F0%9F%87%AE%F0%9F%87%B7%20%40goololgoo%20%F0%9F%94%90%20%D9%88%DB%8C%E2%80%8C%D9%BE%DB%8C%E2%80%8C%D8%A7%D9%86%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%7C%20Free%20Proxy%F0%9F%92%A5 | 🇮🇷 speed: 4.34 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.183:8080#%40internet_azad_2026%2825%20December%29 | 🇬🇧 speed: 0.12 Mbps
