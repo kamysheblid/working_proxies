@@ -1,1 +1,2 @@
-vless://1d908702-d0ad-45a2-b18e-b58adaa6ec79@fstg.apziin.ir:8014?mode=auto&path=%2F%3F&security=none&encryption=mlkem768x25519plus.native.0rtt.T1a5tqMY0zwbdtmGl5CR9ddQhiqHbt3r-212rATofzA&host=soft98.ir&type=xhttp# | 🇮🇷 speed: 15.45 Mbps
+vless://930fde84-6b79-4c4c-af2d-c5f35c408a48@fstg.apziin.ir:8014?mode=auto&path=%2F%3F&security=none&encryption=mlkem768x25519plus.native.0rtt.T1a5tqMY0zwbdtmGl5CR9ddQhiqHbt3r-212rATofzA&host=soft98.ir&type=xhttp# | speed: 3.91 Mbps
+vless://9d2c53e5-56dd-41e0-8abb-7e6bd64d2d37@dlfrgh1.asssgaryanshop.ir:2053?path=%2Fws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=dlfrgh1.asssgaryanshop.ir&fp=chrome&type=ws&allowInsecure=0&sni=dlfrgh1.asssgaryanshop.ir# | speed: 11.81 Mbps
