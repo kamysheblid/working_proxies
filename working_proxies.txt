@@ -1,2 +1,0 @@
-vless://a91c761b-3c31-4e90-8032-351cf15b6f33@185.14.160.141:443?security=reality&encryption=none&pbk=oh9VCPzkVhnX_S_I8jCs6lfNP2Ocf6l6IxAaCZH-tEs&headerType=none&fp=chrome&spx=%2F6672ad64a38ff30&type=tcp&sni=play.google.com&sid=31f4d24fa013# | 🇮🇷 speed: 13.08 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.200:8080#%40FarazV2ray | 🇬🇧 speed: 0.36 Mbps
