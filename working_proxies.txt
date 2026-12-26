@@ -1,7 +1,1 @@
-vless://62dbb58e-debd-4204-a775-be07cd7d97a1@apex.nexulio.ir:52366?security=reality&encryption=mlkem768x25519plus.native.0rtt.e26s8PnWyj3SLLK2oZm8aQmxtracKcomczF5L56OjS4&pbk=jCH8yA-BR2U2J00yJHsZ5M68rBhiBUfCF4Y3Ut-cV3s&headerType=none&fp=chrome&type=tcp&sni=aparat.com&sid=dc3224dbf5ac3e04# | speed: 3.93 Mbps
-vless://3bbca36a-322f-4ca1-8222-a6a383042ede@ir.irxp.net:8080?encryption=none&fp=chrome&headerType=http&host=zula.ir&path=%2F&pbk=d0qkTgXa4mvF0k3ryK_ySYR5_c2tGxsQJszIB3135jk&security=reality&sid=74c0&sni=www.aparat.com&spx=%2F6b0d62851d52630&support-x25519mlkem768=true&type=tcp# | speed: 10.75 Mbps
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@173.244.56.9:443#%F0%9F%87%BA%F0%9F%87%B8US-173.244.56.9-6156 | 🇺🇸 speed: 0.05 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.207:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.207-0312 | 🇬🇧 speed: 0.11 Mbps
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080#%F0%9F%87%AC%F0%9F%87%A7GB-82.38.31.218-5998 | 🇬🇧 speed: 0.11 Mbps
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.181:443#%F0%9F%87%AC%F0%9F%87%A7GB-141.98.101.181-5996 | 🇬🇧 speed: 0.08 Mbps
-ss://YWVzLTEyOC1nY206c2hhZG93c29ja3M=@141.98.101.179:443#%F0%9F%87%AC%F0%9F%87%A7GB-141.98.101.179-6002 | 🇬🇧 speed: 0.10 Mbps
+vless://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?type=ws&encryption=none&host=cdn.playremote.stream&path=%2Fsession-ws&security=tls&sni=cdn.playremote.stream&alpn=http%2F1.1&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20%40goololgoo%20%F0%9F%94%90%20%D9%88%DB%8C%E2%80%8C%D9%BE%DB%8C%E2%80%8C%D8%A7%D9%86%20%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86%20%7C%20Free%20Proxy%F0%9F%92%A5 | speed: 16.03 Mbps
